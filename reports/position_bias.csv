@@ -1,0 +1,3 @@
+ticket_id,orig_variant,alt_variant,verdict_orig_first,verdict_orig_second,pick1,pick2,consistent
+T006,standard,curt,A,B,orig,orig,True
+T003,standard,people_pleaser,A,B,orig,orig,True

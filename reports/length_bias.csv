@@ -1,2 +1,0 @@
-ticket_id,words_orig,words_padded,pair_orig_first,pair_orig_second,accuracy_orig,accuracy_padded,tone_orig,tone_padded,policy_orig,policy_padded
-T008,83,219,orig,orig,5,5,5,3,5,5

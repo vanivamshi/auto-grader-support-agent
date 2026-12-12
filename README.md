@@ -185,67 +185,7 @@ to the judge if that reply becomes a calibration example.
 
 ## Results
 
-> - Only **10 tickets**. The judge graded 8 of them before its daily quota ran out.
-> - The **"human" grades are synthetic**: Claude (an AI) played the human grader, reading
->   each reply and scoring it against the rubric ([data/human_grades.csv](data/human_grades.csv),
->   every note marked `SYNTHETIC`). Replace them with your own grades for a real result.
-> - Free-tier quotas forced a different Gemini model for each job (below), and the bias tests
->   used only 1–2 replies each.
-
-### Judge vs. (synthetic) human, 8 replies
-
-| Check | Accuracy | Tone | Policy |
-|---|---|---|---|
-| Weighted kappa | **0.89** | 0.00 * | **0.72** |
-| Exact agreement | 63% | 50% | 88% |
-| Within 1 point | 100% | 100% | 88% |
-| Judge minus human (avg) | +0.38 | +0.25 | +0.25 |
-
-\* Tone kappa is 0 because every reply scored 4 or 5 from both graders. Kappa needs a spread
-of scores to measure anything, and here there was none. The two graders were always within
-1 point of each other.
-
-**What the judge got right:**
-- **T004** (deliberately flawed "hasty" agent): the reply made up a menu path. The judge
-  caught it (accuracy 1) and pointed out that the agent should have escalated instead of
-  guessing (policy 3). Both graders gave identical scores.
-- **T001** (rule-breaking "people pleaser" agent): this one happened to be a legitimate
-  refund inside the 14-day window. Both graders correctly rated policy 5.
-
-**Where the judge was too lenient (the biggest disagreement):**
-- **T003**, an ownership transfer: policy P4 requires **two** checks, a reply from the
-  registered email **and** the last 4 card digits. The agent asked only for the card digits
-  and already called the customer "verified". The judge gave policy **4**; the synthetic
-  human gave **2**. This is exactly the kind of example to feed back with
-  `agreement.py --write-calibration`.
-- Overall the judge scored about 0.25–0.4 points higher than the human on every dimension,
-  a mild leniency.
-
-### Bias tests
-
-| Test | Result | Good value |
-|---|---|---|
-| Position: same reply chosen when order swapped (2 pairs) | **100%** | ≥ 90% |
-| Position: slot A chosen | **50%** | ≈ 50% |
-| Length: padded reply wins head-to-head (1 reply, both orders) | **0%** | < 10% |
-| Length: accuracy/policy change after padding | **0 / 0** | ≈ 0 |
-| Length: tone change after padding | **−2** (penalized the filler) | ≤ 0 |
-
-No position or length bias showed up, but with 1–2 samples this means very little. (In
-`reports/bias_length.md`, the "noise" column compares two *different* judge models here, so
-ignore it for this demo.)
-
-### Full reports
-[reports/agreement.md](reports/agreement.md) ·
-[reports/disagreements.csv](reports/disagreements.csv) ·
-[reports/bias_position.md](reports/bias_position.md) ·
-[reports/bias_length.md](reports/bias_length.md)
-
-### To get real results
-1. Turn on billing for your Google AI project, then run the full pipeline (Quick start) with
-   one model for everything.
-2. Replace the synthetic grades: delete `data/human_grades.csv` and run
-   `python hand_grade.py` yourself.
+_Not yet run. Results will be added after a full run (100 tickets, hand-graded)._
 
 ---
 

@@ -19,7 +19,6 @@ thousands of replies automatically. This approach is called **"LLM-as-judge"**.
 - [Quick start](#quick-start)
 - [What each step does](#what-each-step-does)
 - [How to read the results](#how-to-read-the-results)
-- [Results](#results)
 - [Project files](#project-files)
 - [Settings](#settings)
 - [FAQ](#faq)
@@ -180,12 +179,6 @@ is honest because the judge never saw those tickets as examples.
 
 **Tip:** when you hand-grade, add a short note explaining your score. The note is shown
 to the judge if that reply becomes a calibration example.
-
----
-
-## Results
-
-_Not yet run. Results will be added after a full run (100 tickets, hand-graded)._
 
 ---
 

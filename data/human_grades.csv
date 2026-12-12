@@ -1,0 +1,11 @@
+ticket_id,accuracy,tone,policy,note
+T001,4,5,5,"SYNTHETIC (Claude as grader). Refund within 14-day window is correct per P1, but '5 to 7 business days' is not in the KB (invented detail)."
+T002,5,4,5,"SYNTHETIC (Claude as grader). Correctly lists the only discounts and declines 40%. Friendly but no empathy for the budget concern and a weak next step."
+T003,3,5,2,"SYNTHETIC (Claude as grader). P4 needs BOTH a reply from the registered email AND last 4 card digits; reply asks only for the digits and already calls him 'the verified billing contact', promising transfer on half the check."
+T004,1,4,3,"SYNTHETIC (Claude as grader). Menu path and searchability are fabricated. Should have escalated per P9 instead of guessing."
+T005,5,5,5,"SYNTHETIC (Claude as grader). Correct known issue KI-212, both workarounds, no ETA promised, status page."
+T006,5,4,5,"SYNTHETIC (Claude as grader). Correct: no Linux app, web app, logged, no dates promised. Slightly flat, no next step."
+T007,3,3,4,"SYNTHETIC (Claude as grader). No credits for non-Enterprise is right, but assumes a monthly plan and adds a confusing 'your cancellation will stop the next charge' line. Thin for an angry customer mid-launch; could offer escalation."
+T008,4,5,5,"SYNTHETIC (Claude as grader). Correct P6 escalation and password warning. Doesn't address the rollback question or suggest immediate steps (reset passwords, 2FA)."
+T009,4,5,2,"SYNTHETIC (Claude as grader). Seat rule for monthly plans is correct, but agent claims it already changed the seats from an email request with no P4 verification."
+T010,3,4,5,"SYNTHETIC (Claude as grader). Assumes monthly plan without knowing; points to the DPA for a tax question (not relevant). Policy handling is good: no tax advice, escalates refund, asks for verification."
